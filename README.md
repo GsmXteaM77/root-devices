@@ -52,6 +52,7 @@ Root sementara tanpa unlock bootloader, biasanya hilang setelah reboot. Untuk ri
 | 💥 **[DirtyFrag mitschud](https://github.com/mitschud/DirtyFrag)** | Varian DirtyFrag dari mitschud |
 | 👻 **[GhostLock](https://github.com/JoinChang/ghostlock-oneplus)** | Eksploit kernel GhostLock (CVE-2026-43499) untuk perangkat Android |
 | 👻 **[GhostLock Amazon](https://github.com/R0rt1z2/GhostLock)** | GhostLock untuk beberapa perangkat Amazon |
+| 🌰 **[Sesame](https://github.com/Haoyu-UT/sesame-root)** | Temporary root kernel 5.10–6.12 via GhostLock (CVE-2026-43499) & InfinityCore Timer (CVE-2026-98260), ada workaround Samsung/OPPO |
 | 📋 **[awesome-temporary-root](https://github.com/fynks/awesome-temporary-root)** | Kurasi temporary root di bootloader terkunci: loader, perangkat, dan metodenya |
 | 🪈 **[DirtyPipeRoot](https://github.com/tiann/DirtyPipeRoot)** | Temporary root memakai DirtyPipe, dari pembuat KernelSU |
 | 🐄 **[GetRoot DirtyCow](https://github.com/j0nk0/GetRoot-Android-DirtyCow)** | Temporary root memakai kerentanan DirtyCow klasik |
