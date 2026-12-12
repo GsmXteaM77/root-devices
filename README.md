@@ -32,6 +32,30 @@
 | 🌰 **[KernelSU](https://github.com/tiann/KernelSU)** | Root di level kernel (GKI), izin per aplikasi, modul mirip Magisk | Perangkat GKI / kernel 5.10+ |
 | 🩹 **[APatch](https://github.com/bmax121/APatch)** | Patch kernel langsung tanpa perlu build kernel sendiri | Perangkat yang tidak didukung KernelSU |
 
+
+## 🌰 Varian KernelSU
+
+| Alat | Kegunaan |
+| :--- | :--- |
+| 🚀 **[KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next)** | Fork KernelSU tingkat lanjut dengan fitur tambahan dan dukungan lebih luas |
+| 📱 **[Samsung_KernelSU_SUSFS](https://github.com/WildKernels/Samsung_KernelSU_SUSFS)** | Kernel Samsung dengan KernelSU + SUSFS |
+| 🌌 **[android_kernel_samsung_sm8550](https://github.com/qlenlen/android_kernel_samsung_sm8550)** | Kernel kustom KernelSU untuk Samsung Galaxy S23 series |
+
+## ⏳ Temporary Root & Eksploit Kernel
+
+Root sementara tanpa unlock bootloader, biasanya hilang setelah reboot. Untuk riset keamanan di perangkat sendiri.
+
+| Alat | Kegunaan |
+| :--- | :--- |
+| 🧨 **[DirtyFrag](https://github.com/V4bel/dirtyfrag)** | Eksploit kernel DirtyFrag |
+| 👻 **[GhostLock](https://github.com/JoinChang/ghostlock-oneplus)** | Eksploit kernel GhostLock (CVE-2026-43499) untuk perangkat Android |
+| 👻 **[GhostLock Amazon](https://github.com/R0rt1z2/GhostLock)** | GhostLock untuk beberapa perangkat Amazon |
+| 📋 **[awesome-temporary-root](https://github.com/fynks/awesome-temporary-root)** | Kurasi temporary root di bootloader terkunci: loader, perangkat, dan metodenya |
+| 🪈 **[DirtyPipeRoot](https://github.com/tiann/DirtyPipeRoot)** | Temporary root memakai DirtyPipe, dari pembuat KernelSU |
+| 🐄 **[GetRoot DirtyCow](https://github.com/j0nk0/GetRoot-Android-DirtyCow)** | Temporary root memakai kerentanan DirtyCow klasik |
+
+> ⚠️ Eksploit kernel sangat tergantung versi kernel dan patch keamanan perangkat. Baca dokumentasi tiap repo sebelum mencoba, dan hanya di perangkat milikmu sendiri.
+
 ## 🧩 Framework & Modul
 
 | Alat | Kegunaan |
