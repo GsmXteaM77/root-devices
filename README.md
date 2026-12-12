@@ -40,6 +40,7 @@
 | 🚀 **[KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next)** | Fork KernelSU tingkat lanjut dengan fitur tambahan dan dukungan lebih luas |
 | 📱 **[Samsung_KernelSU_SUSFS](https://github.com/WildKernels/Samsung_KernelSU_SUSFS)** | Kernel Samsung dengan KernelSU + SUSFS |
 | 🌌 **[android_kernel_samsung_sm8550](https://github.com/qlenlen/android_kernel_samsung_sm8550)** | Kernel kustom KernelSU untuk Samsung Galaxy S23 series |
+| 😈 **[KernelSU diabl0w](https://github.com/diabl0w/KernelSU)** | Fork KernelSU dari diabl0w |
 
 ## ⏳ Temporary Root & Eksploit Kernel
 
@@ -48,6 +49,7 @@ Root sementara tanpa unlock bootloader, biasanya hilang setelah reboot. Untuk ri
 | Alat | Kegunaan |
 | :--- | :--- |
 | 🧨 **[DirtyFrag](https://github.com/V4bel/dirtyfrag)** | Eksploit kernel DirtyFrag |
+| 💥 **[DirtyFrag mitschud](https://github.com/mitschud/DirtyFrag)** | Varian DirtyFrag dari mitschud |
 | 👻 **[GhostLock](https://github.com/JoinChang/ghostlock-oneplus)** | Eksploit kernel GhostLock (CVE-2026-43499) untuk perangkat Android |
 | 👻 **[GhostLock Amazon](https://github.com/R0rt1z2/GhostLock)** | GhostLock untuk beberapa perangkat Amazon |
 | 📋 **[awesome-temporary-root](https://github.com/fynks/awesome-temporary-root)** | Kurasi temporary root di bootloader terkunci: loader, perangkat, dan metodenya |
