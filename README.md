@@ -90,6 +90,12 @@ Root sementara tanpa unlock bootloader, biasanya hilang setelah reboot. Untuk ri
 
 ---
 
+## 📝 Changelog
+
+Lihat [CHANGELOG.md](CHANGELOG.md) untuk catatan perubahan, termasuk sinkronisasi tag rilis KernelSU Samsung.
+
+---
+
 <div align="center">
 
 ```bash
