@@ -37,7 +37,7 @@
 
 | Alat | Kegunaan |
 | :--- | :--- |
-| 👾 **[KernelSU Samsung GsmXteaM](https://github.com/GsmXteaM77/KernelSU)** | Port KernelSU terbaru ke fork Samsung (RKP/KDP/DEFEX dipertahankan), rilis [samsung-v2.17](https://github.com/GsmXteaM77/KernelSU/releases/tag/samsung-v2.17), teruji late-load di SM-X115 via DirtyFrag |
+| 👾 **[KernelSU Samsung GsmXteaM](https://github.com/GsmXteaM77/KernelSU)** | Port KernelSU terbaru ke fork Samsung (RKP/KDP/DEFEX dipertahankan), rilis [samsung-v2.18](https://github.com/GsmXteaM77/KernelSU/releases/tag/samsung-v2.18), teruji late-load di SM-X115 via DirtyFrag |
 | 🚀 **[KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next)** | Fork KernelSU tingkat lanjut dengan fitur tambahan dan dukungan lebih luas |
 | 📱 **[Samsung_KernelSU_SUSFS](https://github.com/WildKernels/Samsung_KernelSU_SUSFS)** | Kernel Samsung dengan KernelSU + SUSFS |
 | 🌌 **[android_kernel_samsung_sm8550](https://github.com/qlenlen/android_kernel_samsung_sm8550)** | Kernel kustom KernelSU untuk Samsung Galaxy S23 series |
